@@ -1,0 +1,14 @@
+[
+{
+  "directory": "C:/Users/DELL/Desktop/college-code-cpp/30 -project quiz game/build",
+  "command": "C:\\mingw64\\bin\\c++.exe -I\"C:/Users/DELL/Desktop/college-code-cpp/30 -project quiz game/include\" -std=c++20 -Wall -Wextra -Wpedantic -o CMakeFiles\\run.dir\\app\\main.cpp.obj -c \"C:\\Users\\DELL\\Desktop\\college-code-cpp\\30 -project quiz game\\app\\main.cpp\"",
+  "file": "C:/Users/DELL/Desktop/college-code-cpp/30 -project quiz game/app/main.cpp",
+  "output": "C:/Users/DELL/Desktop/college-code-cpp/30 -project quiz game/build/CMakeFiles/run.dir/app/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/DELL/Desktop/college-code-cpp/30 -project quiz game/build",
+  "command": "C:\\mingw64\\bin\\c++.exe -I\"C:/Users/DELL/Desktop/college-code-cpp/30 -project quiz game/include\" -std=c++20 -Wall -Wextra -Wpedantic -o CMakeFiles\\run.dir\\src\\logic.cpp.obj -c \"C:\\Users\\DELL\\Desktop\\college-code-cpp\\30 -project quiz game\\src\\logic.cpp\"",
+  "file": "C:/Users/DELL/Desktop/college-code-cpp/30 -project quiz game/src/logic.cpp",
+  "output": "C:/Users/DELL/Desktop/college-code-cpp/30 -project quiz game/build/CMakeFiles/run.dir/src/logic.cpp.obj"
+}
+]

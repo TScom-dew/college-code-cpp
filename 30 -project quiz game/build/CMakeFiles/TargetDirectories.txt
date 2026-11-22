@@ -1,0 +1,3 @@
+C:/Users/DELL/Desktop/college-code-cpp/30 -project quiz game/build/CMakeFiles/run.dir
+C:/Users/DELL/Desktop/college-code-cpp/30 -project quiz game/build/CMakeFiles/edit_cache.dir
+C:/Users/DELL/Desktop/college-code-cpp/30 -project quiz game/build/CMakeFiles/rebuild_cache.dir
