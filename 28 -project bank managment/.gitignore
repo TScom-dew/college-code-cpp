@@ -1,0 +1,12 @@
+# Ignore CMake build artifacts
+build/
+.cache/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+
+
+# Ignore compiled executables
+*.exe
+*.out
+*.app
