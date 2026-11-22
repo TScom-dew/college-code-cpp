@@ -1,3 +1,54 @@
+//?=============================================================
+//? New Version
+
+/*
+
+#pragma once
+
+#include <iostream>
+#include <array>
+#include <string>
+#include <vector>
+
+#ifdef _WIN32
+    #include <windows.h>
+    #define BEEP(fre, dur) Beep(fre, dur)
+#else
+    #include <unistd.h>
+    #define BEEP(fre, dur) do { std::cout << '\a' << std::flush; } while (0)
+#endif
+
+struct Question {
+    std::string prompt;
+    std::array<std::string, 4> options;
+    char correct_answer;
+};
+
+class QuizGame {
+public:
+    QuizGame();
+    void play_quiz();
+
+private:
+
+    static constexpr int NUM_QUESTIONS = 5;
+    static constexpr int QUESTION_PARTS = 6;
+
+    
+    std::vector<Question> questions_;
+
+    void display_question(const Question& question, int question_number) const;
+    void countdown_timer(int seconds) const;
+    char get_user_answer() const;
+    int check_answer(char user_answer, char correct_answer) const;
+    int update_score(int score, int result) const;
+};
+*/
+
+//?=============================================================
+//? Old version
+
+
 #pragma  once
 
 #include <iostream>
@@ -8,16 +59,6 @@
 #include <cctype>
 #include<ios>
 #include<limits>
-
-// only for sound alert system
-#ifdef WIN32
-    #include <windows.h>
-    #define BEEP(fre, dur) Beep(fre, dur)
-#else
-    #include<unistd.h>
-    #define BEEP(fre, dur) printf("\a")
-#endif
-
 
 class QuizGame{
 
@@ -50,7 +91,7 @@ class QuizGame{
 
     void play_quiz(); // to start quiz
 
-    // private:
+    private:
     void display_question(const std::string question[], int question_number);
     // to show questions
 

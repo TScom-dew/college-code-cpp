@@ -2,8 +2,7 @@
 #include "logic.h"
 
 int main() {
-    QuizGame run;
-    
-    run.play_quiz();
+    QuizGame game;
+    game.play_quiz();
     return 0;
 }
