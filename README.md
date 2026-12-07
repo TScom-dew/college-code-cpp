@@ -9,6 +9,7 @@
 [Check first issue](https://github.com/TScom-dew/college-code-cpp/issues/1)
 
 
+
 ---
 ## 📖 About
 This repository serves as a personal archive for all C++ programming assignments, lab exercises, and projects completed during college coursework. It helps track academic progress and provides a centralized location for code reference.
