@@ -5,9 +5,7 @@
 > college c++ programming task or activity.
 
 <br>
-
 [Check first issue](https://github.com/TScom-dew/college-code-cpp/issues/1)
-
 
 
 ---
