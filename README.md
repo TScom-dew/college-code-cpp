@@ -4,9 +4,9 @@
 > Purpose:- This repo is created to Manage and store </br>
 > college c++ programming task or activity.
 
+<br>
 
-
-
+[Check first issue](https://github.com/TScom-dew/college-code-cpp/issues/1)
 
 
 
