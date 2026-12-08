@@ -13,7 +13,7 @@ class myClass{
         }
 
         myClass operator+(myClass &obj){
-            return myClass(obj.real + obj.imag);
+            return myClass(real + obj.real , imag+ obj.imag);
         }
 
         void display(){
