@@ -5,7 +5,7 @@ int main(){
 
     system("cls");
     std::cout<<"\n" ;
-    system("color 0A");
+    system("color 09");
     std::cout<<"Welcome to the C++ Programming World!\n";
     // system("color 0A");
     std::cout << "Hello, Programmer!\n";
