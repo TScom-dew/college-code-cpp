@@ -1,0 +1,68 @@
+# C++ build artifacts
+*.o
+*.obj
+*.so
+*.dll
+*.dylib
+*.a
+*.lib
+*.exe
+*.out
+*.app
+
+# Debug and profiling files
+*.dSYM/
+*.pdb
+*.ilk
+*.map
+*.stackdump
+core
+
+# Compiled executables and build directories
+build/
+bin/
+Debug/
+Release/
+CMakeFiles/
+CMakeCache.txt
+cmake-build-*/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.suo
+*.user
+*.sln.docstates
+
+# Visual Studio files
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.sln
+.vs/
+
+# Code::Blocks files
+*.cbp
+*.layout
+*.depend
+
+# Qt Creator files
+*.pro.user*
+
+# Temporary and backup files
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+deskstop.ini
+
+# Logs and local configuration
+*.log
+.env
+.env.*
